@@ -1,0 +1,50 @@
+body {
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     background-color: rgb(220, 196, 255);
+     color: #5e2020;
+line-height: normal;
+max-width: fit-content;
+margin: 20px;
+}
+h1, h2, h3 { 
+    color: rgb(73, 23, 13);
+}
+img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 13px;
+}
+table {
+       width: 100%;
+       border-collapse: collapse;
+       background: rgb(188, 139, 135);
+}
+th {
+background: rgb(192, 182, 162);
+color: rgb(125, 114, 100);
+}
+th, td {
+border: 1px solid rgb(13, 75, 141);
+padding: 13px;
+text-align: center;
+}
+button{
+background: rgb(70, 13, 9);
+color: rgb(223, 219, 213);
+border: none;
+padding: 13px 21px;
+border-radius: 10px;
+cursor: pointer;
+margin: 6px;
+}
+body.dark-bg {
+    background-color: #ecb9d0 !important;
+    color: rgb(175, 52, 136) !important;
+}
+body.dark-bg h1,
+ body.dark-bg h2,
+body.dark-bg h3 {
+    color : #ffd7000 !impor#tant;
+}
+
+
